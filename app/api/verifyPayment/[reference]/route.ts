@@ -99,7 +99,7 @@ export async function GET(
       {
         method: "GET",
         headers: {
-          Authorization: `Bearer sk_test_ce4e2defaa5fa831c6c6a110b3cea6b348b42ece`,
+          Authorization: `Bearer ${process.env.PAYSTACK_SECRET}`,
           "Content-Type": "application/json",
         },
       },
