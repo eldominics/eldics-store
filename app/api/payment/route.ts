@@ -19,7 +19,7 @@ export async function POST(request: Request) {
       {
         method: "POST",
         headers: {
-          Authorization: `Bearer sk_test_ce4e2defaa5fa831c6c6a110b3cea6b348b42ece`,
+          Authorization: `Bearer ${process.env.PAYSTACK_SECRET}`,
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
